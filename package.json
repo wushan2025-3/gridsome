@@ -1,0 +1,19 @@
+{
+  "name": "my-gridsome-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "gridsome develop --port 8080",
+    "build": "gridsome build",
+    "explore": "gridsome explore",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "gridsome": "^0.7.0",
+    "vue": "^2.7.16"
+  },
+  "overrides": {
+    "sharp": "0.32.6",
+    "fsevents": "2.3.3"
+  }
+}
